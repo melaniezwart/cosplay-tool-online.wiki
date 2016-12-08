@@ -16,7 +16,7 @@ Functions
 * Friends/watch list
 
 Entities
-_* User_
+* _User_
 * Cosplay project
 * Materials
 
