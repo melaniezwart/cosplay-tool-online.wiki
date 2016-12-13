@@ -1,7 +1,17 @@
 Framework
 * Front-end
+   * Home
+   * Cosplay page
+   * User page
+   * User settings page
 * Rest calls
+   * User rest calls
+   * Material rest calls
+   * Cosplay project rest calls
 * Login system
+   * Security
+   * _md5 passwords_
+   * Login
 * Messaging system
 * Forum
 * Storing and showing images
@@ -22,5 +32,8 @@ Entities
 
 Database
 * SQL scripts
+   * _user scripts_
+   * _material scripts_
+   * cosplay project scripts
 * Online database set up
 * Well thought out plan
